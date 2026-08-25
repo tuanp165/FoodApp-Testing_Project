@@ -1,0 +1,621 @@
+{
+  "id": "6c09c983-a991-4c8a-a367-5bf25d433061",
+  "version": "2.0",
+  "name": "SuaTTMonAn",
+  "url": "https://localhost:44340/CuaHang/CH_QuanLyMonAn",
+  "tests": [{
+    "id": "2c8b2811-eb2a-43e6-895a-98cdb3a06cf8",
+    "name": "TC_Edit_01",
+    "commands": [{
+      "id": "f8b91482-e5f3-4327-9dd0-a13358528416",
+      "comment": "",
+      "command": "open",
+      "target": "https://localhost:44340/Account/Login",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0b043641-4f9f-42f9-9166-ca2e440128a6",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1059x900",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2c495d25-53fb-4bc0-96b9-c89294b984d2",
+      "comment": "",
+      "command": "click",
+      "target": "name=email",
+      "targets": [
+        ["name=email", "name"],
+        ["css=.mb-3 > .form-control", "css:finder"],
+        ["xpath=//input[@name='email']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1e26119f-66d0-4b18-9457-879a0867bc29",
+      "comment": "",
+      "command": "type",
+      "target": "name=email",
+      "targets": [
+        ["name=email", "name"],
+        ["css=.mb-3 > .form-control", "css:finder"],
+        ["xpath=//input[@name='email']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "cuahang1@gmail.com"
+    }, {
+      "id": "85f0e88d-0000-4b28-af5a-4c9997fbe8a4",
+      "comment": "",
+      "command": "click",
+      "target": "name=matkhau",
+      "targets": [
+        ["name=matkhau", "name"],
+        ["css=.mb-2 > .form-control", "css:finder"],
+        ["xpath=//input[@name='matkhau']", "xpath:attributes"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8650608f-9470-4a21-a5a8-df48ddbc0709",
+      "comment": "",
+      "command": "type",
+      "target": "name=matkhau",
+      "targets": [
+        ["name=matkhau", "name"],
+        ["css=.mb-2 > .form-control", "css:finder"],
+        ["xpath=//input[@name='matkhau']", "xpath:attributes"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "123"
+    }, {
+      "id": "893ab382-b409-4809-a6b2-79b2b112fe92",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn",
+      "targets": [
+        ["css=.btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//button", "xpath:position"],
+        ["xpath=//button[contains(.,'Đăng Nhập')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "9ce8cc90-20e8-4fef-8edd-83a7c8853498",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=🍕 Quản lý món ăn",
+      "targets": [
+        ["linkText=🍕 Quản lý món ăn", "linkText"],
+        ["css=a:nth-child(3)", "css:finder"],
+        ["xpath=//a[contains(text(),'🍕 Quản lý món ăn')]", "xpath:link"],
+        ["xpath=//a[contains(@href, '/CuaHang/CH_QuanLyMonAn')]", "xpath:href"],
+        ["xpath=//a[2]", "xpath:position"],
+        ["xpath=//a[contains(.,'🍕 Quản lý món ăn')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "054f14da-2af2-4bf0-a88e-f08d6b7e2cb7",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Sửa",
+      "targets": [
+        ["linkText=Sửa", "linkText"],
+        ["css=tr:nth-child(1) > td > .btn", "css:finder"],
+        ["xpath=//a[contains(@href, '/CuaHang/SuaMonAn/26')]", "xpath:href"],
+        ["xpath=//td[8]/a", "xpath:position"],
+        ["xpath=//a[contains(.,' Sửa')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "fb264550-771b-4e44-90bc-450c2022a8d1",
+      "comment": "",
+      "command": "type",
+      "target": "id=TenMon",
+      "targets": [
+        ["id=TenMon", "id"],
+        ["name=TenMon", "name"],
+        ["css=#TenMon", "css:finder"],
+        ["xpath=//input[@id='TenMon']", "xpath:attributes"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": "Lẩu dê"
+    }, {
+      "id": "d83dde67-5ef4-44c4-8421-1c375077065c",
+      "comment": "",
+      "command": "click",
+      "target": "id=Gia",
+      "targets": [
+        ["id=Gia", "id"],
+        ["name=Gia", "name"],
+        ["css=#Gia", "css:finder"],
+        ["xpath=//input[@id='Gia']", "xpath:attributes"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3bed14e5-1b82-43e3-b0f8-a8d0e632d8da",
+      "comment": "",
+      "command": "type",
+      "target": "id=Gia",
+      "targets": [
+        ["id=Gia", "id"],
+        ["name=Gia", "name"],
+        ["css=#Gia", "css:finder"],
+        ["xpath=//input[@id='Gia']", "xpath:attributes"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "500"
+    }, {
+      "id": "37ade1df-3130-4b8a-9a6b-cdab9f85b760",
+      "comment": "",
+      "command": "click",
+      "target": "id=SoLuong",
+      "targets": [
+        ["id=SoLuong", "id"],
+        ["name=SoLuong", "name"],
+        ["css=#SoLuong", "css:finder"],
+        ["xpath=//input[@id='SoLuong']", "xpath:attributes"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "11022a47-9f17-44f3-bab6-644505a0b842",
+      "comment": "",
+      "command": "type",
+      "target": "id=SoLuong",
+      "targets": [
+        ["id=SoLuong", "id"],
+        ["name=SoLuong", "name"],
+        ["css=#SoLuong", "css:finder"],
+        ["xpath=//input[@id='SoLuong']", "xpath:attributes"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": "10"
+    }, {
+      "id": "aebccf75-b6fd-4fab-98ea-d1fbdd49817d",
+      "comment": "",
+      "command": "click",
+      "target": "id=MoTa",
+      "targets": [
+        ["id=MoTa", "id"],
+        ["name=MoTa", "name"],
+        ["css=#MoTa", "css:finder"],
+        ["xpath=//textarea[@id='MoTa']", "xpath:attributes"],
+        ["xpath=//textarea", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "fd6ac742-c558-4b0f-b46e-057cb84d95a0",
+      "comment": "",
+      "command": "type",
+      "target": "id=MoTa",
+      "targets": [
+        ["id=MoTa", "id"],
+        ["name=MoTa", "name"],
+        ["css=#MoTa", "css:finder"],
+        ["xpath=//textarea[@id='MoTa']", "xpath:attributes"],
+        ["xpath=//textarea", "xpath:position"]
+      ],
+      "value": "Lẩu thái chua cay hấp dẫn với nhiều topping ngon"
+    }, {
+      "id": "95d50ed4-9413-48b1-ae18-9c76f858d568",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn-primary",
+      "targets": [
+        ["css=.btn-primary", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//button", "xpath:position"],
+        ["xpath=//button[contains(.,' Cập nhật')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "c43ddbc5-4925-4313-a4b2-1ade8928b34b",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "94341d56-755a-46be-bd81-d35b59d55954",
+    "name": "TC_Edit_02",
+    "commands": [{
+      "id": "862800f4-6e19-42d3-b137-247527697533",
+      "comment": "",
+      "command": "open",
+      "target": "https://localhost:44340/CuaHang/SuaMonAn/26",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b9cf1f1e-c69d-45df-a8df-e016a9cb04b2",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1059x900",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6c3665e6-3803-4b79-a2ee-a3065ad06510",
+      "comment": "",
+      "command": "click",
+      "target": "id=TenMon",
+      "targets": [
+        ["id=TenMon", "id"],
+        ["name=TenMon", "name"],
+        ["css=#TenMon", "css:finder"],
+        ["xpath=//input[@id='TenMon']", "xpath:attributes"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "85b8fcef-0e49-42b9-b1b5-314b97771f63",
+      "comment": "",
+      "command": "type",
+      "target": "id=TenMon",
+      "targets": [
+        ["id=TenMon", "id"],
+        ["name=TenMon", "name"],
+        ["css=#TenMon", "css:finder"],
+        ["xpath=//input[@id='TenMon']", "xpath:attributes"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b36b3b5b-1a4b-46f1-9763-b04a63a8e55d",
+      "comment": "",
+      "command": "click",
+      "target": "id=Gia",
+      "targets": [
+        ["id=Gia", "id"],
+        ["name=Gia", "name"],
+        ["css=#Gia", "css:finder"],
+        ["xpath=//input[@id='Gia']", "xpath:attributes"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2c2e0b4c-c765-4f3e-9ce4-6560617bdf9a",
+      "comment": "",
+      "command": "type",
+      "target": "id=Gia",
+      "targets": [
+        ["id=Gia", "id"],
+        ["name=Gia", "name"],
+        ["css=#Gia", "css:finder"],
+        ["xpath=//input[@id='Gia']", "xpath:attributes"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "1000000"
+    }, {
+      "id": "1268bb07-8b08-4ac7-ac0a-c5fbf511254a",
+      "comment": "",
+      "command": "click",
+      "target": "id=SoLuong",
+      "targets": [
+        ["id=SoLuong", "id"],
+        ["name=SoLuong", "name"],
+        ["css=#SoLuong", "css:finder"],
+        ["xpath=//input[@id='SoLuong']", "xpath:attributes"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "07abd4f4-3983-4de9-ac11-67708e83af05",
+      "comment": "",
+      "command": "type",
+      "target": "id=SoLuong",
+      "targets": [
+        ["id=SoLuong", "id"],
+        ["name=SoLuong", "name"],
+        ["css=#SoLuong", "css:finder"],
+        ["xpath=//input[@id='SoLuong']", "xpath:attributes"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": "100"
+    }, {
+      "id": "77f64bd3-a105-4dc4-a9ad-39f157e84119",
+      "comment": "",
+      "command": "click",
+      "target": "id=MaLoai",
+      "targets": [
+        ["id=MaLoai", "id"],
+        ["name=MaLoai", "name"],
+        ["css=#MaLoai", "css:finder"],
+        ["xpath=//select[@id='MaLoai']", "xpath:attributes"],
+        ["xpath=//select", "xpath:position"],
+        ["xpath=//select[contains(.,'--Chọn loại--\nĂn vặt\nChè thái\nĐồ uống\nKhác\nMón chính\nTráng miệng')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "6c6b5088-d26f-4d53-be1a-aed547231a05",
+      "comment": "",
+      "command": "select",
+      "target": "id=MaLoai",
+      "targets": [],
+      "value": "label=Khác"
+    }, {
+      "id": "01d8ae04-7f71-40d9-94fc-a0112d9aa901",
+      "comment": "",
+      "command": "click",
+      "target": "id=MoTa",
+      "targets": [
+        ["id=MoTa", "id"],
+        ["name=MoTa", "name"],
+        ["css=#MoTa", "css:finder"],
+        ["xpath=//textarea[@id='MoTa']", "xpath:attributes"],
+        ["xpath=//textarea", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1dfe47ab-71aa-466c-8293-cb94a7db363e",
+      "comment": "",
+      "command": "type",
+      "target": "id=MoTa",
+      "targets": [
+        ["id=MoTa", "id"],
+        ["name=MoTa", "name"],
+        ["css=#MoTa", "css:finder"],
+        ["xpath=//textarea[@id='MoTa']", "xpath:attributes"],
+        ["xpath=//textarea", "xpath:position"]
+      ],
+      "value": "Lẩu thái chua cay hấp dẫn với nhiều topping ngon nhất"
+    }, {
+      "id": "a57f52df-279a-4855-9499-abbc80e6f2b5",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn-primary",
+      "targets": [
+        ["css=.btn-primary", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//button", "xpath:position"],
+        ["xpath=//button[contains(.,' Cập nhật')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "b4eeb295-09dd-4ea1-a41b-d338446ff012",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "5a7eb2ee-4ccd-4c00-b681-1b53b1c75164",
+    "name": "TC_Edit_03",
+    "commands": [{
+      "id": "21c2d995-9945-44fe-913a-3fda7e6c2b85",
+      "comment": "",
+      "command": "open",
+      "target": "https://localhost:44340/CuaHang/SuaMonAn/26",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "1267dae7-bd62-4b2b-9222-1473d8374b4a",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1059x900",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "7e1b88e4-b0f7-47cd-80c9-841fe5e2fa09",
+      "comment": "",
+      "command": "type",
+      "target": "id=TenMon",
+      "targets": [
+        ["id=TenMon", "id"],
+        ["name=TenMon", "name"],
+        ["css=#TenMon", "css:finder"],
+        ["xpath=//input[@id='TenMon']", "xpath:attributes"],
+        ["xpath=//div/input", "xpath:position"]
+      ],
+      "value": "Lẩu dê 039@"
+    }, {
+      "id": "7c22a70f-c268-453e-9420-8d006ec92c09",
+      "comment": "",
+      "command": "click",
+      "target": "id=Gia",
+      "targets": [
+        ["id=Gia", "id"],
+        ["name=Gia", "name"],
+        ["css=#Gia", "css:finder"],
+        ["xpath=//input[@id='Gia']", "xpath:attributes"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "83ecfb48-9b30-4709-8c10-823bc1f6b8f3",
+      "comment": "",
+      "command": "type",
+      "target": "id=Gia",
+      "targets": [
+        ["id=Gia", "id"],
+        ["name=Gia", "name"],
+        ["css=#Gia", "css:finder"],
+        ["xpath=//input[@id='Gia']", "xpath:attributes"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "1000000"
+    }, {
+      "id": "7073ff36-4a4e-4ab3-b9a9-1714aced9b6f",
+      "comment": "",
+      "command": "click",
+      "target": "id=SoLuong",
+      "targets": [
+        ["id=SoLuong", "id"],
+        ["name=SoLuong", "name"],
+        ["css=#SoLuong", "css:finder"],
+        ["xpath=//input[@id='SoLuong']", "xpath:attributes"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3e22c450-c46b-4c4c-943f-988fedb31d15",
+      "comment": "",
+      "command": "click",
+      "target": "id=MaLoai",
+      "targets": [
+        ["id=MaLoai", "id"],
+        ["name=MaLoai", "name"],
+        ["css=#MaLoai", "css:finder"],
+        ["xpath=//select[@id='MaLoai']", "xpath:attributes"],
+        ["xpath=//select", "xpath:position"],
+        ["xpath=//select[contains(.,'--Chọn loại--\nĂn vặt\nChè thái\nĐồ uống\nKhác\nMón chính\nTráng miệng')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "8834092b-c2f0-4831-b3cf-10d6c6143b87",
+      "comment": "",
+      "command": "click",
+      "target": "id=MoTa",
+      "targets": [
+        ["id=MoTa", "id"],
+        ["name=MoTa", "name"],
+        ["css=#MoTa", "css:finder"],
+        ["xpath=//textarea[@id='MoTa']", "xpath:attributes"],
+        ["xpath=//textarea", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "91a3edc5-8aba-43ef-a53b-ea66d375774d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn-primary",
+      "targets": [
+        ["css=.btn-primary", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//button", "xpath:position"],
+        ["xpath=//button[contains(.,' Cập nhật')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "71841e47-0334-48e4-b673-17bc77255d28",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "0a363f4e-6d00-41a2-8ca8-98094ab11c65",
+    "name": "TC_Edit_07",
+    "commands": [{
+      "id": "bd03160b-cc55-404a-9cba-f7f806cb5606",
+      "comment": "",
+      "command": "open",
+      "target": "https://localhost:44340/CuaHang/SuaMonAn/26",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e4de4951-6b02-47aa-932c-33e2bc8d874a",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1059x900",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "58fc149e-42e1-4e3f-8c9a-15dd03225c28",
+      "comment": "",
+      "command": "click",
+      "target": "id=Gia",
+      "targets": [
+        ["id=Gia", "id"],
+        ["name=Gia", "name"],
+        ["css=#Gia", "css:finder"],
+        ["xpath=//input[@id='Gia']", "xpath:attributes"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8158e3ad-54af-4bdc-a592-2d5fcdc4820f",
+      "comment": "",
+      "command": "type",
+      "target": "id=Gia",
+      "targets": [
+        ["id=Gia", "id"],
+        ["name=Gia", "name"],
+        ["css=#Gia", "css:finder"],
+        ["xpath=//input[@id='Gia']", "xpath:attributes"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "-100000"
+    }, {
+      "id": "8e60e5c6-fba9-48b3-ae82-c1f161863af3",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn-primary",
+      "targets": [
+        ["css=.btn-primary", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//button", "xpath:position"],
+        ["xpath=//button[contains(.,' Cập nhật')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "919f3b4b-e558-4ebe-b4c1-e250b18c0793",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "e9eb2c3a-7285-4ebe-bd9f-20e21548dbe0",
+    "name": "TC_Edit_17",
+    "commands": [{
+      "id": "c09895f7-ca8c-427d-9cfd-b5a6220da5ec",
+      "comment": "",
+      "command": "open",
+      "target": "https://localhost:44340/CuaHang/CH_QuanLyMonAn",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "8fd73f9f-e529-4cf9-b1db-8859bcbf08f4",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1059x900",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "dca26c62-d7cd-4247-b56d-bfb41f90457d",
+      "comment": "",
+      "command": "click",
+      "target": "css=tr:nth-child(2) > td > .btn",
+      "targets": [
+        ["css=tr:nth-child(2) > td > .btn", "css:finder"],
+        ["xpath=//a[contains(@href, '/CuaHang/SuaMonAn/27')]", "xpath:href"],
+        ["xpath=//tr[2]/td[8]/a", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7f7f8430-02f8-4484-8cc6-168eaf2096bd",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn-primary",
+      "targets": [
+        ["css=.btn-primary", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//button", "xpath:position"],
+        ["xpath=//button[contains(.,' Cập nhật')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "2abd9cba-5920-484a-839f-4caf324fffea",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "8c968f6e-51b2-4dfe-af06-6cd2586dfedf",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["2c8b2811-eb2a-43e6-895a-98cdb3a06cf8"]
+  }],
+  "urls": ["https://localhost:44340/Account/Login", "https://localhost:44340/CuaHang/SuaMonAn/26", "https://localhost:44340/CuaHang/CH_QuanLyMonAn"],
+  "plugins": []
+}

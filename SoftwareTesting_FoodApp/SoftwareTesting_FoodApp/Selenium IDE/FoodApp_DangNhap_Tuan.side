@@ -1,0 +1,66 @@
+{
+  "id": "foodapp-dangnhap-suite",
+  "version": "2.0",
+  "name": "FoodApp_DangNhap_Tuan",
+  "url": "https://localhost:44340",
+  "tests": [
+    {
+      "id": "tc-dn-21",
+      "name": "TC21_Login_Valid",
+      "commands": [
+        { "id": "cmd-21-01", "comment": "Mo trang Dang Nhap", "command": "open", "target": "/Account/Login", "targets": [], "value": "" },
+        { "id": "cmd-21-02", "comment": "Nhap Email hop le", "command": "type", "target": "name=email", "targets": [], "value": "hoangductu0209@gmail.com" },
+        { "id": "cmd-21-03", "comment": "Nhap Mat khau chinh xac", "command": "type", "target": "name=matkhau", "targets": [], "value": "123" },
+        { "id": "cmd-21-04", "comment": "Nhan nut Dang Nhap", "command": "click", "target": "css=button[type=submit]", "targets": [], "value": "" },
+        { "id": "cmd-21-05", "comment": "Cho trang chu load xong", "command": "waitForElementPresent", "target": "css=.navbar", "targets": [], "value": "5000" },
+        { "id": "cmd-21-06", "comment": "Xac nhan trang chu hien thi - dang nhap thanh cong", "command": "verifyElementPresent", "target": "css=.navbar", "targets": [], "value": "" }
+      ]
+    },
+    {
+      "id": "tc-dn-22",
+      "name": "TC22_Login_WrongEmail",
+      "commands": [
+        { "id": "cmd-22-01", "comment": "Mo trang Dang Nhap", "command": "open", "target": "/Account/Login", "targets": [], "value": "" },
+        { "id": "cmd-22-02", "comment": "Nhap Email KHONG ton tai", "command": "type", "target": "name=email", "targets": [], "value": "wrongemail@x.com" },
+        { "id": "cmd-22-03", "comment": "Nhap Mat khau hop le", "command": "type", "target": "name=matkhau", "targets": [], "value": "123" },
+        { "id": "cmd-22-04", "comment": "Nhan nut Dang Nhap", "command": "click", "target": "css=button[type=submit]", "targets": [], "value": "" },
+        { "id": "cmd-22-05", "comment": "Cho thong bao loi xuat hien", "command": "waitForElementPresent", "target": "css=.alert-danger", "targets": [], "value": "5000" },
+        { "id": "cmd-22-06", "comment": "Xac nhan thong bao loi hien thi", "command": "verifyElementPresent", "target": "css=.alert-danger", "targets": [], "value": "" }
+      ]
+    },
+    {
+      "id": "tc-dn-23",
+      "name": "TC23_Login_WrongPass",
+      "commands": [
+        { "id": "cmd-23-01", "comment": "Mo trang Dang Nhap", "command": "open", "target": "/Account/Login", "targets": [], "value": "" },
+        { "id": "cmd-23-02", "comment": "Nhap Email dung ton tai trong DB", "command": "type", "target": "name=email", "targets": [], "value": "hoangductu0209@gmail.com" },
+        { "id": "cmd-23-03", "comment": "Nhap Mat khau SAI", "command": "type", "target": "name=matkhau", "targets": [], "value": "Wrong123" },
+        { "id": "cmd-23-04", "comment": "Nhan nut Dang Nhap", "command": "click", "target": "css=button[type=submit]", "targets": [], "value": "" },
+        { "id": "cmd-23-05", "comment": "Cho thong bao loi xuat hien", "command": "waitForElementPresent", "target": "css=.alert-danger", "targets": [], "value": "5000" },
+        { "id": "cmd-23-06", "comment": "Xac nhan thong bao loi hien thi", "command": "verifyElementPresent", "target": "css=.alert-danger", "targets": [], "value": "" }
+      ]
+    },
+    {
+      "id": "tc-dn-24",
+      "name": "TC24_Login_Empty",
+      "commands": [
+        { "id": "cmd-24-01", "comment": "Mo trang Dang Nhap", "command": "open", "target": "/Account/Login", "targets": [], "value": "" },
+        { "id": "cmd-24-02", "comment": "Bo trong ca 2 truong nhan Dang Nhap", "command": "click", "target": "css=button[type=submit]", "targets": [], "value": "" },
+        { "id": "cmd-24-03", "comment": "Xac nhan van o trang Login - HTML5 required chan", "command": "verifyElementPresent", "target": "name=email", "targets": [], "value": "" },
+        { "id": "cmd-24-04", "comment": "Xac nhan o Email van rong", "command": "verifyValue", "target": "name=email", "targets": [], "value": "" }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "suite-dangnhap",
+      "name": "DangNhap_Suite",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": ["tc-dn-21", "tc-dn-22", "tc-dn-23", "tc-dn-24"]
+    }
+  ],
+  "urls": ["https://localhost:44340"],
+  "plugins": []
+}

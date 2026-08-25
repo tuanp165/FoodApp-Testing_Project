@@ -1,0 +1,506 @@
+{
+  "id": "68b94577-af70-4944-9e6f-608f1ac72ea2",
+  "version": "2.0",
+  "name": "SuaTTTaiKhoan",
+  "url": "https://localhost:44340/KhachHang/KH_ThongTin",
+  "tests": [{
+    "id": "a30460f6-cacc-4bd0-9d31-e0a5956928cf",
+    "name": "TC_Email_29",
+    "commands": [{
+      "id": "b2c97516-5009-4eec-b80d-4a847e3a9921",
+      "comment": "",
+      "command": "open",
+      "target": "https://localhost:44340/KhachHang/KH_ThongTin",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ecc23eee-ead1-4ab5-b3fd-14eefa69374e",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1061x900",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "09370663-6f42-49a5-bf3a-90095b09e7dc",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Sửa hồ sơ",
+      "targets": [
+        ["linkText=Sửa hồ sơ", "linkText"],
+        ["css=.btn-warning", "css:finder"],
+        ["xpath=//a[contains(@href, '/KhachHang/SuaThongTin/8')]", "xpath:href"],
+        ["xpath=//div[3]/a", "xpath:position"],
+        ["xpath=//a[contains(.,' Sửa hồ sơ')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "ed9b3fce-9f7c-44f0-8c9e-4b24abeb7c17",
+      "comment": "",
+      "command": "click",
+      "target": "id=Email",
+      "targets": [
+        ["id=Email", "id"],
+        ["name=Email", "name"],
+        ["css=#Email", "css:finder"],
+        ["xpath=//input[@id='Email']", "xpath:attributes"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "777c849f-2f7f-424b-94de-1b2b9e6a7e72",
+      "comment": "",
+      "command": "type",
+      "target": "id=Email",
+      "targets": [
+        ["id=Email", "id"],
+        ["name=Email", "name"],
+        ["css=#Email", "css:finder"],
+        ["xpath=//input[@id='Email']", "xpath:attributes"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": "cuonggmail.com"
+    }, {
+      "id": "8a5ee35d-eda7-40b6-b49c-02049d545884",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn-primary",
+      "targets": [
+        ["css=.btn-primary", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//div[2]/button", "xpath:position"],
+        ["xpath=//button[contains(.,' Lưu thay đổi')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "e50e7d93-9951-42e9-a3a0-fe118fbe54fd",
+    "name": "TC_Email_25",
+    "commands": [{
+      "id": "0a2d8e15-acb9-449e-87ad-a4b333dc06d4",
+      "comment": "",
+      "command": "open",
+      "target": "https://localhost:44340/KhachHang/KH_ThongTin",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "643ab82a-8805-4c82-942e-c970ebf02763",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1059x900",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e13a104c-9233-466a-bb2b-862033bbca45",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Sửa hồ sơ",
+      "targets": [
+        ["linkText=Sửa hồ sơ", "linkText"],
+        ["css=.btn-warning", "css:finder"],
+        ["xpath=//a[contains(@href, '/KhachHang/SuaThongTin/8')]", "xpath:href"],
+        ["xpath=//div[3]/a", "xpath:position"],
+        ["xpath=//a[contains(.,' Sửa hồ sơ')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "b5a3e154-34e5-4569-99d5-67a6df165ff3",
+      "comment": "",
+      "command": "click",
+      "target": "id=Email",
+      "targets": [
+        ["id=Email", "id"],
+        ["name=Email", "name"],
+        ["css=#Email", "css:finder"],
+        ["xpath=//input[@id='Email']", "xpath:attributes"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ae7d4d41-42ab-4efb-8654-698373176697",
+      "comment": "",
+      "command": "click",
+      "target": "id=Email",
+      "targets": [
+        ["id=Email", "id"],
+        ["name=Email", "name"],
+        ["css=#Email", "css:finder"],
+        ["xpath=//input[@id='Email']", "xpath:attributes"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b1f8640d-6746-4b50-9e0a-5996b623dd42",
+      "comment": "",
+      "command": "type",
+      "target": "id=Email",
+      "targets": [
+        ["id=Email", "id"],
+        ["name=Email", "name"],
+        ["css=#Email", "css:finder"],
+        ["xpath=//input[@id='Email']", "xpath:attributes"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": "cuongca@gmail.com"
+    }, {
+      "id": "72078a89-2633-4ad3-a255-a62836930af8",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn-primary",
+      "targets": [
+        ["css=.btn-primary", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//div[2]/button", "xpath:position"],
+        ["xpath=//button[contains(.,' Lưu thay đổi')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "040524b3-942e-480a-a760-4f0b71702f0a",
+    "name": "TC_Email_4",
+    "commands": [{
+      "id": "7f4e31c2-ac9d-45d2-b72b-cfe0d7d833b5",
+      "comment": "",
+      "command": "open",
+      "target": "https://localhost:44340/KhachHang/KH_ThongTin",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b50e6b3c-3cf9-4298-8071-b9e9e78978e2",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1059x900",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3f82a463-73bd-4d09-9f38-594bee58ac20",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Sửa hồ sơ",
+      "targets": [
+        ["linkText=Sửa hồ sơ", "linkText"],
+        ["css=.btn-warning", "css:finder"],
+        ["xpath=//a[contains(@href, '/KhachHang/SuaThongTin/10')]", "xpath:href"],
+        ["xpath=//div[3]/a", "xpath:position"],
+        ["xpath=//a[contains(.,' Sửa hồ sơ')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "1020a51f-a45d-4912-bae5-7f1c062421ed",
+      "comment": "",
+      "command": "click",
+      "target": "id=HoTen",
+      "targets": [
+        ["id=HoTen", "id"],
+        ["name=HoTen", "name"],
+        ["css=#HoTen", "css:finder"],
+        ["xpath=//input[@id='HoTen']", "xpath:attributes"],
+        ["xpath=//div/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "01221d18-a539-4936-98b6-a2ec42b2db5e",
+      "comment": "",
+      "command": "type",
+      "target": "id=HoTen",
+      "targets": [
+        ["id=HoTen", "id"],
+        ["name=HoTen", "name"],
+        ["css=#HoTen", "css:finder"],
+        ["xpath=//input[@id='HoTen']", "xpath:attributes"],
+        ["xpath=//div/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e690a953-ef06-468e-858a-13e6e1774792",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn-primary",
+      "targets": [
+        ["css=.btn-primary", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//div[2]/button", "xpath:position"],
+        ["xpath=//button[contains(.,' Lưu thay đổi')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "606c6386-0c55-4362-8a9a-bbfd435558cc",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "84a99888-5c0c-4b90-a04b-282ed86bbeb0",
+    "name": "TC_Email_12",
+    "commands": [{
+      "id": "b84f12ce-90d4-4cec-b93c-3eb70c23ec90",
+      "comment": "",
+      "command": "open",
+      "target": "https://localhost:44340/KhachHang/KH_ThongTin",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a3f7446e-95d0-4d3a-9496-e413a69045b6",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1059x900",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0240be01-5bd0-430e-96bd-c44e54c4b497",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Sửa hồ sơ",
+      "targets": [
+        ["linkText=Sửa hồ sơ", "linkText"],
+        ["css=.btn-warning", "css:finder"],
+        ["xpath=//a[contains(@href, '/KhachHang/SuaThongTin/10')]", "xpath:href"],
+        ["xpath=//div[3]/a", "xpath:position"],
+        ["xpath=//a[contains(.,' Sửa hồ sơ')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "d14cfe11-13ca-4446-bbc2-30fc164bd6fa",
+      "comment": "",
+      "command": "click",
+      "target": "id=SDT",
+      "targets": [
+        ["id=SDT", "id"],
+        ["name=SDT", "name"],
+        ["css=#SDT", "css:finder"],
+        ["xpath=//input[@id='SDT']", "xpath:attributes"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "32997be4-f3b6-418b-8408-b8737b709ab6",
+      "comment": "",
+      "command": "type",
+      "target": "id=SDT",
+      "targets": [
+        ["id=SDT", "id"],
+        ["name=SDT", "name"],
+        ["css=#SDT", "css:finder"],
+        ["xpath=//input[@id='SDT']", "xpath:attributes"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "0987465736"
+    }, {
+      "id": "d9af1b86-87d6-48a9-b578-3708945e74c9",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn-primary",
+      "targets": [
+        ["css=.btn-primary", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//div[2]/button", "xpath:position"],
+        ["xpath=//button[contains(.,' Lưu thay đổi')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "67aa186d-c3fa-4210-8294-075a388b908e",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "e6529ced-1310-4ea3-8fb5-3e5bc9b365a3",
+    "name": "TC_Email_1",
+    "commands": [{
+      "id": "e0f54abc-5688-4309-bfc6-c46a838c88d1",
+      "comment": "",
+      "command": "open",
+      "target": "https://localhost:44340/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b9a617ad-3c97-4ef5-a475-07d612aad80f",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1064x900",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9bff6550-017a-49c1-8d1e-b0a609d47e38",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Đăng nhập",
+      "targets": [
+        ["linkText=Đăng nhập", "linkText"],
+        ["css=.nav-item:nth-child(6) > .nav-link", "css:finder"],
+        ["xpath=//a[contains(text(),'Đăng nhập')]", "xpath:link"],
+        ["xpath=//div[@id='mainNav']/ul/li[6]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/Account/Login')]", "xpath:href"],
+        ["xpath=//li[6]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Đăng nhập')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "ddc403b5-4916-4cdf-843a-794a8f40a1fa",
+      "comment": "",
+      "command": "click",
+      "target": "name=email",
+      "targets": [
+        ["name=email", "name"],
+        ["css=.mb-3 > .form-control", "css:finder"],
+        ["xpath=//input[@name='email']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "cc55d431-9fca-4177-a5ee-7f22e57818b4",
+      "comment": "",
+      "command": "click",
+      "target": "name=email",
+      "targets": [
+        ["name=email", "name"],
+        ["css=.mb-3 > .form-control", "css:finder"],
+        ["xpath=//input[@name='email']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "00a198d1-1c62-4f10-b469-76ad43512974",
+      "comment": "",
+      "command": "type",
+      "target": "name=email",
+      "targets": [
+        ["name=email", "name"],
+        ["css=.mb-3 > .form-control", "css:finder"],
+        ["xpath=//input[@name='email']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "cuongpc@gmail.com"
+    }, {
+      "id": "823809ee-e14d-4885-897f-c15b38dbe160",
+      "comment": "",
+      "command": "click",
+      "target": "name=matkhau",
+      "targets": [
+        ["name=matkhau", "name"],
+        ["css=.mb-2 > .form-control", "css:finder"],
+        ["xpath=//input[@name='matkhau']", "xpath:attributes"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "155de334-662e-4d7a-bfcb-529517cbe45c",
+      "comment": "",
+      "command": "type",
+      "target": "name=matkhau",
+      "targets": [
+        ["name=matkhau", "name"],
+        ["css=.mb-2 > .form-control", "css:finder"],
+        ["xpath=//input[@name='matkhau']", "xpath:attributes"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "123"
+    }, {
+      "id": "61e7ab03-1759-48ca-aa7c-d89b9a4b956f",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn",
+      "targets": [
+        ["css=.btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//button", "xpath:position"],
+        ["xpath=//button[contains(.,'Đăng Nhập')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "669551d3-2dc4-4105-a476-11230bba9879",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Tài khoản",
+      "targets": [
+        ["linkText=Tài khoản", "linkText"],
+        ["css=.show:nth-child(1)", "css:finder"],
+        ["xpath=//a[contains(text(),'Tài khoản')]", "xpath:link"],
+        ["xpath=//div[@id='mainNav']/ul/li[5]/a", "xpath:idRelative"],
+        ["xpath=(//a[contains(@href, '#')])[4]", "xpath:href"],
+        ["xpath=//li[5]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Tài khoản')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "76958a2c-f548-445d-b684-b833c32a63fd",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Thông tin",
+      "targets": [
+        ["linkText=Thông tin", "linkText"],
+        ["css=.show > li:nth-child(2) > .dropdown-item", "css:finder"],
+        ["xpath=//a[contains(text(),'Thông tin')]", "xpath:link"],
+        ["xpath=//div[@id='mainNav']/ul/li[5]/ul/li[2]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/KhachHang/KH_ThongTin')]", "xpath:href"],
+        ["xpath=//li[5]/ul/li[2]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Thông tin')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "0b09f026-8067-439b-9029-d3990a78bd4a",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Sửa hồ sơ",
+      "targets": [
+        ["linkText=Sửa hồ sơ", "linkText"],
+        ["css=.btn-warning", "css:finder"],
+        ["xpath=//a[contains(@href, '/KhachHang/SuaThongTin/10')]", "xpath:href"],
+        ["xpath=//div[3]/a", "xpath:position"],
+        ["xpath=//a[contains(.,' Sửa hồ sơ')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "e8c74859-b1cc-46b5-81b4-59e069671157",
+      "comment": "",
+      "command": "click",
+      "target": "id=HoTen",
+      "targets": [
+        ["id=HoTen", "id"],
+        ["name=HoTen", "name"],
+        ["css=#HoTen", "css:finder"],
+        ["xpath=//input[@id='HoTen']", "xpath:attributes"],
+        ["xpath=//div/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c11614df-2d7a-46c1-a514-1fc4c3430be2",
+      "comment": "",
+      "command": "type",
+      "target": "id=HoTen",
+      "targets": [
+        ["id=HoTen", "id"],
+        ["name=HoTen", "name"],
+        ["css=#HoTen", "css:finder"],
+        ["xpath=//input[@id='HoTen']", "xpath:attributes"],
+        ["xpath=//div/div/input", "xpath:position"]
+      ],
+      "value": "Nguyễn Xuân Tèo"
+    }, {
+      "id": "c4fd5ad1-db22-43ed-b856-de65a58dc380",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn-primary",
+      "targets": [
+        ["css=.btn-primary", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//div[2]/button", "xpath:position"],
+        ["xpath=//button[contains(.,' Lưu thay đổi')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "e83d0436-25b5-4b5f-ba2e-41ea6e900429",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://localhost:44340/KhachHang/KH_ThongTin", "https://localhost:44340/"],
+  "plugins": []
+}

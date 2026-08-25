@@ -1,0 +1,666 @@
+{
+  "id": "6bb5c8a1-7c34-4282-8c9d-281f9ac529d2",
+  "version": "2.0",
+  "name": "DangKy",
+  "url": "https://localhost:44340/Account/Register",
+  "tests": [{
+    "id": "e722f8ea-354e-430b-b5fc-321af44c48c7",
+    "name": "TC03_DK_Dể trống họ tên_validate bắt buộc",
+    "commands": [{
+      "id": "f9154266-f74e-4d09-8b3f-a281ccaf2615",
+      "comment": "",
+      "command": "open",
+      "target": "https://localhost:44340/Account/Register",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a6b83e9e-770c-45a2-968e-34856c1b1a52",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1059x900",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d6bf5b7e-0882-463e-8884-597fca1fef77",
+      "comment": "",
+      "command": "click",
+      "target": "name=SDT",
+      "targets": [
+        ["name=SDT", "name"],
+        ["css=.input-group:nth-child(4) > .form-control", "css:finder"],
+        ["xpath=//input[@name='SDT']", "xpath:attributes"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "bdb15f68-cce0-4553-a01c-81defb2abe6a",
+      "comment": "",
+      "command": "type",
+      "target": "name=SDT",
+      "targets": [
+        ["name=SDT", "name"],
+        ["css=.input-group:nth-child(4) > .form-control", "css:finder"],
+        ["xpath=//input[@name='SDT']", "xpath:attributes"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "0987654326"
+    }, {
+      "id": "3aa8f5b4-cec4-40b3-9244-716936ee9ad4",
+      "comment": "",
+      "command": "type",
+      "target": "name=Email",
+      "targets": [
+        ["name=Email", "name"],
+        ["css=.input-group:nth-child(6) > .form-control", "css:finder"],
+        ["xpath=//input[@name='Email']", "xpath:attributes"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": "cuongpc@gmail.com"
+    }, {
+      "id": "e86f8548-edae-462a-bdaa-95243573c8a7",
+      "comment": "",
+      "command": "click",
+      "target": "name=Email",
+      "targets": [
+        ["name=Email", "name"],
+        ["css=.input-group:nth-child(6) > .form-control", "css:finder"],
+        ["xpath=//input[@name='Email']", "xpath:attributes"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a604b0a7-feae-45b6-bcbe-fb83e09e72bc",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn",
+      "targets": [
+        ["css=.btn", "css:finder"],
+        ["xpath=//button", "xpath:position"],
+        ["xpath=//button[contains(.,'Đăng Ký')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "0f6e4c07-bdcd-4dca-8645-6faf41dec12c",
+    "name": "TC016_DK_Email sai định dạng (thiếu @)_báo lỗi",
+    "commands": [{
+      "id": "190dcada-d281-48de-bf4e-851793725df9",
+      "comment": "",
+      "command": "open",
+      "target": "https://localhost:44340/Account/Register",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6f356f68-28c4-4537-8897-e48f36a3e0f1",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1061x900",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3a9bdcba-23b5-4979-bf50-3269a72f1cda",
+      "comment": "",
+      "command": "click",
+      "target": "name=HoTen",
+      "targets": [
+        ["name=HoTen", "name"],
+        ["css=.input-group:nth-child(2) > .form-control", "css:finder"],
+        ["xpath=//input[@name='HoTen']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "254a3bbf-2fde-4e1f-b261-d4b1f5182ef5",
+      "comment": "",
+      "command": "type",
+      "target": "name=HoTen",
+      "targets": [
+        ["name=HoTen", "name"],
+        ["css=.input-group:nth-child(2) > .form-control", "css:finder"],
+        ["xpath=//input[@name='HoTen']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "cương nguyễn"
+    }, {
+      "id": "9d893cc6-de92-4fa0-a2f8-0dd77b45d13e",
+      "comment": "",
+      "command": "click",
+      "target": "name=Email",
+      "targets": [
+        ["name=Email", "name"],
+        ["css=.input-group:nth-child(6) > .form-control", "css:finder"],
+        ["xpath=//input[@name='Email']", "xpath:attributes"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "099b8c8c-c94e-44d1-a1ab-de90ff19983c",
+      "comment": "",
+      "command": "type",
+      "target": "name=Email",
+      "targets": [
+        ["name=Email", "name"],
+        ["css=.input-group:nth-child(6) > .form-control", "css:finder"],
+        ["xpath=//input[@name='Email']", "xpath:attributes"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": "cuongpcgmail.com"
+    }, {
+      "id": "4a7b54e8-5a31-4890-b98a-dd47c4eae668",
+      "comment": "",
+      "command": "click",
+      "target": "name=MatKhau",
+      "targets": [
+        ["name=MatKhau", "name"],
+        ["css=.input-group:nth-child(8) > .form-control", "css:finder"],
+        ["xpath=//input[@name='MatKhau']", "xpath:attributes"],
+        ["xpath=//div[4]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "58e164b7-1e86-4cae-81d5-094eb2fd112e",
+      "comment": "",
+      "command": "type",
+      "target": "name=MatKhau",
+      "targets": [
+        ["name=MatKhau", "name"],
+        ["css=.input-group:nth-child(8) > .form-control", "css:finder"],
+        ["xpath=//input[@name='MatKhau']", "xpath:attributes"],
+        ["xpath=//div[4]/input", "xpath:position"]
+      ],
+      "value": "123"
+    }, {
+      "id": "4f087cc6-d683-4563-b16b-d9ef292d9733",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn",
+      "targets": [
+        ["css=.btn", "css:finder"],
+        ["xpath=//button", "xpath:position"],
+        ["xpath=//button[contains(.,'Đăng Ký')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "0158affd-9e02-4d61-9bc0-a59a9cb81c0a",
+    "name": "TC022_DK_Mật khẩu 2 ký tự (dưới biên)_báo lỗi",
+    "commands": [{
+      "id": "f27ffb11-71e4-4aa2-8da6-d94b536abd52",
+      "comment": "",
+      "command": "open",
+      "target": "https://localhost:44340/Account/Register",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "e8b2ecca-b209-4d32-b473-0ed1a2a2494a",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1063x900",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "920f60b8-c44a-4850-b1df-e7cbc55b09f7",
+      "comment": "",
+      "command": "click",
+      "target": "name=HoTen",
+      "targets": [
+        ["name=HoTen", "name"],
+        ["css=.input-group:nth-child(2) > .form-control", "css:finder"],
+        ["xpath=//input[@name='HoTen']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "afa2dc8d-49e7-4a3c-ae1f-12953c2b4973",
+      "comment": "",
+      "command": "type",
+      "target": "name=HoTen",
+      "targets": [
+        ["name=HoTen", "name"],
+        ["css=.input-group:nth-child(2) > .form-control", "css:finder"],
+        ["xpath=//input[@name='HoTen']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "cương nguyễn"
+    }, {
+      "id": "d9eed008-3671-4fd3-9f6d-43125a3a4ea4",
+      "comment": "",
+      "command": "click",
+      "target": "name=Email",
+      "targets": [
+        ["name=Email", "name"],
+        ["css=.input-group:nth-child(6) > .form-control", "css:finder"],
+        ["xpath=//input[@name='Email']", "xpath:attributes"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "10360c02-c8bc-4d3c-baa3-04c347768416",
+      "comment": "",
+      "command": "type",
+      "target": "name=Email",
+      "targets": [
+        ["name=Email", "name"],
+        ["css=.input-group:nth-child(6) > .form-control", "css:finder"],
+        ["xpath=//input[@name='Email']", "xpath:attributes"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": "cuongpc@gmail.com"
+    }, {
+      "id": "9e39ca3b-b3d2-418d-8b04-c55eb9b0e194",
+      "comment": "",
+      "command": "click",
+      "target": "name=MatKhau",
+      "targets": [
+        ["name=MatKhau", "name"],
+        ["css=.input-group:nth-child(8) > .form-control", "css:finder"],
+        ["xpath=//input[@name='MatKhau']", "xpath:attributes"],
+        ["xpath=//div[4]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a3f5f87f-c6f3-48ed-a1a0-c2a270365d23",
+      "comment": "",
+      "command": "type",
+      "target": "name=MatKhau",
+      "targets": [
+        ["name=MatKhau", "name"],
+        ["css=.input-group:nth-child(8) > .form-control", "css:finder"],
+        ["xpath=//input[@name='MatKhau']", "xpath:attributes"],
+        ["xpath=//div[4]/input", "xpath:position"]
+      ],
+      "value": "12"
+    }, {
+      "id": "923a45b6-7344-487d-b0a1-3a151bacf475",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn",
+      "targets": [
+        ["css=.btn", "css:finder"],
+        ["xpath=//button", "xpath:position"],
+        ["xpath=//button[contains(.,'Đăng Ký')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "bfe4f02c-8439-4b27-9f75-25e67e854b59",
+    "name": "TC040_DK_Đăng ký tài khoản hợp lệ đầy đủ thông tin",
+    "commands": [{
+      "id": "53bf206f-6158-4dce-9057-ac310cda6ae4",
+      "comment": "",
+      "command": "open",
+      "target": "https://localhost:44340/Account/Register",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "ce012eeb-6d5a-4752-966c-b90a329216ca",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1059x900",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d6c55f65-ce16-4bdf-a67c-814ded3c6509",
+      "comment": "",
+      "command": "click",
+      "target": "name=HoTen",
+      "targets": [
+        ["name=HoTen", "name"],
+        ["css=.input-group:nth-child(2) > .form-control", "css:finder"],
+        ["xpath=//input[@name='HoTen']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "882063c1-899a-41cf-9908-bbed46197f97",
+      "comment": "",
+      "command": "type",
+      "target": "name=HoTen",
+      "targets": [
+        ["name=HoTen", "name"],
+        ["css=.input-group:nth-child(2) > .form-control", "css:finder"],
+        ["xpath=//input[@name='HoTen']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "cương nguyễn"
+    }, {
+      "id": "b0c95af1-7609-4c0c-be12-fa6932226093",
+      "comment": "",
+      "command": "click",
+      "target": "name=SDT",
+      "targets": [
+        ["name=SDT", "name"],
+        ["css=.input-group:nth-child(4) > .form-control", "css:finder"],
+        ["xpath=//input[@name='SDT']", "xpath:attributes"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "979d65c4-e24d-4902-8f5b-5e23433c5512",
+      "comment": "",
+      "command": "type",
+      "target": "name=SDT",
+      "targets": [
+        ["name=SDT", "name"],
+        ["css=.input-group:nth-child(4) > .form-control", "css:finder"],
+        ["xpath=//input[@name='SDT']", "xpath:attributes"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "0987654786"
+    }, {
+      "id": "b276a840-730c-4c1e-b247-94759f00f43a",
+      "comment": "",
+      "command": "click",
+      "target": "name=Email",
+      "targets": [
+        ["name=Email", "name"],
+        ["css=.input-group:nth-child(6) > .form-control", "css:finder"],
+        ["xpath=//input[@name='Email']", "xpath:attributes"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3ffda129-9639-40f8-b455-56800c5b278b",
+      "comment": "",
+      "command": "type",
+      "target": "name=Email",
+      "targets": [
+        ["name=Email", "name"],
+        ["css=.input-group:nth-child(6) > .form-control", "css:finder"],
+        ["xpath=//input[@name='Email']", "xpath:attributes"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": "cuongpc@gmail.com"
+    }, {
+      "id": "e1c72274-c278-432a-bcc7-0044143c7aa7",
+      "comment": "",
+      "command": "click",
+      "target": "name=MatKhau",
+      "targets": [
+        ["name=MatKhau", "name"],
+        ["css=.input-group:nth-child(8) > .form-control", "css:finder"],
+        ["xpath=//input[@name='MatKhau']", "xpath:attributes"],
+        ["xpath=//div[4]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "bf6211f5-e7d5-45e8-9445-198aa021da42",
+      "comment": "",
+      "command": "type",
+      "target": "name=MatKhau",
+      "targets": [
+        ["name=MatKhau", "name"],
+        ["css=.input-group:nth-child(8) > .form-control", "css:finder"],
+        ["xpath=//input[@name='MatKhau']", "xpath:attributes"],
+        ["xpath=//div[4]/input", "xpath:position"]
+      ],
+      "value": "123"
+    }, {
+      "id": "cd61d774-8f69-414c-8d06-088b93df2cb5",
+      "comment": "",
+      "command": "click",
+      "target": "css=.form-check:nth-child(1)",
+      "targets": [
+        ["css=.form-check:nth-child(1)", "css:finder"],
+        ["xpath=//div[5]/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f3c3c13f-0903-4269-83e2-5d6c2d4e209f",
+      "comment": "",
+      "command": "click",
+      "target": "id=gtNam",
+      "targets": [
+        ["id=gtNam", "id"],
+        ["name=GioiTinh", "name"],
+        ["css=#gtNam", "css:finder"],
+        ["xpath=//input[@id='gtNam']", "xpath:attributes"],
+        ["xpath=//div[5]/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "894005c0-f86b-4488-a3ce-1b6713402fff",
+      "comment": "",
+      "command": "click",
+      "target": "name=NgaySinh",
+      "targets": [
+        ["name=NgaySinh", "name"],
+        ["css=.input-group:nth-child(12) > .form-control", "css:finder"],
+        ["xpath=//input[@name='NgaySinh']", "xpath:attributes"],
+        ["xpath=//div[6]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f4de369a-e64b-4abb-9229-1c6f3643173b",
+      "comment": "",
+      "command": "type",
+      "target": "name=NgaySinh",
+      "targets": [
+        ["name=NgaySinh", "name"],
+        ["css=.input-group:nth-child(12) > .form-control", "css:finder"],
+        ["xpath=//input[@name='NgaySinh']", "xpath:attributes"],
+        ["xpath=//div[6]/input", "xpath:position"]
+      ],
+      "value": "0002-12-02"
+    }, {
+      "id": "2237aa9e-d7a4-4838-adf0-8758109778fc",
+      "comment": "",
+      "command": "type",
+      "target": "name=NgaySinh",
+      "targets": [
+        ["name=NgaySinh", "name"],
+        ["css=.input-group:nth-child(12) > .form-control", "css:finder"],
+        ["xpath=//input[@name='NgaySinh']", "xpath:attributes"],
+        ["xpath=//div[6]/input", "xpath:position"]
+      ],
+      "value": "0020-12-02"
+    }, {
+      "id": "72817563-3b5b-408a-aae5-f7b5336d5a47",
+      "comment": "",
+      "command": "type",
+      "target": "name=NgaySinh",
+      "targets": [
+        ["name=NgaySinh", "name"],
+        ["css=.input-group:nth-child(12) > .form-control", "css:finder"],
+        ["xpath=//input[@name='NgaySinh']", "xpath:attributes"],
+        ["xpath=//div[6]/input", "xpath:position"]
+      ],
+      "value": "0200-12-02"
+    }, {
+      "id": "c7c91d18-2ddd-4cb3-af53-63fe54e31f44",
+      "comment": "",
+      "command": "type",
+      "target": "name=NgaySinh",
+      "targets": [
+        ["name=NgaySinh", "name"],
+        ["css=.input-group:nth-child(12) > .form-control", "css:finder"],
+        ["xpath=//input[@name='NgaySinh']", "xpath:attributes"],
+        ["xpath=//div[6]/input", "xpath:position"]
+      ],
+      "value": "2005-12-02"
+    }, {
+      "id": "6c2a84cb-29f8-4a67-b1d6-6841b876477e",
+      "comment": "",
+      "command": "click",
+      "target": "name=DiaChi",
+      "targets": [
+        ["name=DiaChi", "name"],
+        ["css=.input-group:nth-child(14) > .form-control", "css:finder"],
+        ["xpath=//input[@name='DiaChi']", "xpath:attributes"],
+        ["xpath=//div[7]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "baf625f4-e044-43e2-beb2-2927865d4810",
+      "comment": "",
+      "command": "type",
+      "target": "name=DiaChi",
+      "targets": [
+        ["name=DiaChi", "name"],
+        ["css=.input-group:nth-child(14) > .form-control", "css:finder"],
+        ["xpath=//input[@name='DiaChi']", "xpath:attributes"],
+        ["xpath=//div[7]/input", "xpath:position"]
+      ],
+      "value": "Hồ Chí Minh"
+    }, {
+      "id": "b9f51777-dd3d-4ba2-90d6-ca46f8f7757f",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn",
+      "targets": [
+        ["css=.btn", "css:finder"],
+        ["xpath=//button", "xpath:position"],
+        ["xpath=//button[contains(.,'Đăng Ký')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "a7e4751d-c89d-4b7f-9c3c-d53dda18f59e",
+    "name": "TC_DK_Email_Đăng ký email đã tồn tại_thông báo trùng",
+    "commands": [{
+      "id": "0cbf685f-18e9-4ae5-8dba-d3ce3255db6e",
+      "comment": "",
+      "command": "open",
+      "target": "https://localhost:44340/Account/Register",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d88dfa27-a667-46b7-bd3e-dc3e630a7cda",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1061x900",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "944687c5-88e6-4a17-9302-b451a6b9393e",
+      "comment": "",
+      "command": "click",
+      "target": "name=HoTen",
+      "targets": [
+        ["name=HoTen", "name"],
+        ["css=.input-group:nth-child(2) > .form-control", "css:finder"],
+        ["xpath=//input[@name='HoTen']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "fb808663-ebcd-405a-92d3-ad68f328ecda",
+      "comment": "",
+      "command": "type",
+      "target": "name=HoTen",
+      "targets": [
+        ["name=HoTen", "name"],
+        ["css=.input-group:nth-child(2) > .form-control", "css:finder"],
+        ["xpath=//input[@name='HoTen']", "xpath:attributes"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "cương nguyễn"
+    }, {
+      "id": "068cb3ae-7e2c-4220-b379-296be40548d4",
+      "comment": "",
+      "command": "type",
+      "target": "name=SDT",
+      "targets": [
+        ["name=SDT", "name"],
+        ["css=.input-group:nth-child(4) > .form-control", "css:finder"],
+        ["xpath=//input[@name='SDT']", "xpath:attributes"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "0987654786"
+    }, {
+      "id": "f7a6732e-d524-416c-a89e-508cddcd0ee4",
+      "comment": "",
+      "command": "type",
+      "target": "name=Email",
+      "targets": [
+        ["name=Email", "name"],
+        ["css=.input-group:nth-child(6) > .form-control", "css:finder"],
+        ["xpath=//input[@name='Email']", "xpath:attributes"],
+        ["xpath=//div[3]/input", "xpath:position"]
+      ],
+      "value": "cuongpc@gmail.com"
+    }, {
+      "id": "1f0d7269-ccb5-4c22-ba6f-632917e4db07",
+      "comment": "",
+      "command": "type",
+      "target": "name=NgaySinh",
+      "targets": [
+        ["name=NgaySinh", "name"],
+        ["css=.input-group:nth-child(12) > .form-control", "css:finder"],
+        ["xpath=//input[@name='NgaySinh']", "xpath:attributes"],
+        ["xpath=//div[6]/input", "xpath:position"]
+      ],
+      "value": "2005-12-02"
+    }, {
+      "id": "569e93e3-d396-4b15-a8a2-bdadfa69e0a7",
+      "comment": "",
+      "command": "type",
+      "target": "name=DiaChi",
+      "targets": [
+        ["name=DiaChi", "name"],
+        ["css=.input-group:nth-child(14) > .form-control", "css:finder"],
+        ["xpath=//input[@name='DiaChi']", "xpath:attributes"],
+        ["xpath=//div[7]/input", "xpath:position"]
+      ],
+      "value": "Hồ Chí Minh"
+    }, {
+      "id": "5cdaeba0-43de-4b00-92b2-3224dcc73a03",
+      "comment": "",
+      "command": "click",
+      "target": "name=MatKhau",
+      "targets": [
+        ["name=MatKhau", "name"],
+        ["css=.input-group:nth-child(8) > .form-control", "css:finder"],
+        ["xpath=//input[@name='MatKhau']", "xpath:attributes"],
+        ["xpath=//div[4]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "56601e9d-11dd-4982-b3a5-794c660d5ba9",
+      "comment": "",
+      "command": "type",
+      "target": "name=MatKhau",
+      "targets": [
+        ["name=MatKhau", "name"],
+        ["css=.input-group:nth-child(8) > .form-control", "css:finder"],
+        ["xpath=//input[@name='MatKhau']", "xpath:attributes"],
+        ["xpath=//div[4]/input", "xpath:position"]
+      ],
+      "value": "123"
+    }, {
+      "id": "f4d4bb29-da4e-447c-9cc3-6ca950307f53",
+      "comment": "",
+      "command": "click",
+      "target": "id=gtNam",
+      "targets": [
+        ["id=gtNam", "id"],
+        ["name=GioiTinh", "name"],
+        ["css=#gtNam", "css:finder"],
+        ["xpath=//input[@id='gtNam']", "xpath:attributes"],
+        ["xpath=//div[5]/div/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c441363a-df0d-47cf-873e-63dfb9a2af8b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.btn",
+      "targets": [
+        ["css=.btn", "css:finder"],
+        ["xpath=//button", "xpath:position"],
+        ["xpath=//button[contains(.,'Đăng Ký')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "b1080ef2-0d18-436a-b75d-01fa07ec06f3",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["e722f8ea-354e-430b-b5fc-321af44c48c7"]
+  }],
+  "urls": ["https://localhost:44340/", "https://localhost:44340/Account/Register"],
+  "plugins": []
+}
